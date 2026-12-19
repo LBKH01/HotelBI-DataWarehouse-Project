@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.dtproj.user
+*.database
+*.ispac
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+~$*.xlsx
+~$*.docx
+
+# SQL backups
+*.bak
