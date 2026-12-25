@@ -1,0 +1,7 @@
+{
+  "name": "Lusitania Hotel BI",
+  "dataColors": ["#1B365D", "#2A9D8F", "#E76F51", "#E9C46A", "#457B9D", "#6D597A", "#264653", "#F4A261"],
+  "background": "#F4F6F9",
+  "foreground": "#1E293B",
+  "tableAccent": "#2A9D8F"
+}
